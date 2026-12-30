@@ -1,0 +1,11 @@
+LICENSE
+README.md
+setup.py
+linmix/__init__.py
+linmix/linmix.py
+linmix.egg-info/PKG-INFO
+linmix.egg-info/SOURCES.txt
+linmix.egg-info/dependency_links.txt
+linmix.egg-info/requires.txt
+linmix.egg-info/top_level.txt
+tests/test.py
