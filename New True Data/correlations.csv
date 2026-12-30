@@ -1,0 +1,10 @@
+pair,group,n
+VI-RMSD,Exo,15
+VI-RMSD,Non-Exo,15
+VI-RMSD,All,30
+VI-NVA,Exo,15
+VI-NVA,Non-Exo,15
+VI-NVA,All,30
+NVA-RMSD,Exo,15
+NVA-RMSD,Non-Exo,15
+NVA-RMSD,All,30
